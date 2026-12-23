@@ -1,0 +1,8 @@
+{
+  "name": "Remix MAYA AI",
+  "description": "A personal AI assistant with a dark futuristic design, luminous blue accents, and bilingual Hindi and English chat.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
